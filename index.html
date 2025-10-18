@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Secret Envelope - Password Protected Letter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+    <div id="envelope" class="envelope" aria-label="Closed envelope. Click to open." role="button" tabindex="0">
+      <div class="env-body" aria-hidden="true">
+        <div class="flap"></div>
+        <div class="paper" id="paper" aria-hidden="true">
+          <h2 class="small" style="text-align: left;"> <u>Hi 03081999</u></h2>
+          <div id="letterContent" class="letter-body">
+            <p>Hello —</p>
+            <p>This message was locked behind a password. Congratulations, you found it!</p>
+            <p class="small">— Sent with ♥</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hint">
+      <span>For the Three of You</span>
+      <span class="beating-heart" aria-label="Heart">❤️</span>
+    </div>
+  </div>
+
+  <!-- Password Modal -->
+  <div id="modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document">
+      <h3>Enter Password</h3>
+      <p>Type the password (Day) to reveal the letter.</p>
+      <div class="field">
+        <input id="pwd" type="password" inputmode="text" placeholder="Password" aria-label="Password" />
+        <button id="submitBtn" class="primary">Open</button>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;justify-content:flex-end">
+        <button id="cancelBtn" class="ghost">Cancel</button>
+      </div>
+      <div id="err" class="error" style="display:none"> Uh-Oh, You Forgot By? :<. Try again.</div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
